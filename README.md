@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=A94F2D&height=260&section=header&text=Prasad&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=26&descAlignY=60" width="100%" alt="Prasad Lolage - Java Backend Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=A94F2D&height=260&section=header&text=Prasad&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=26&descAlignY=60" width="100%" alt="Prasad Lolage - Software Developer" />
 </div>
 
 ## 👨‍💻 About Me
