@@ -5,7 +5,7 @@
 ## 👨‍💻 About Me
 
 * 🎓 Computer Engineering Student
-* ☕ Aspiring Java Backend Developer
+* ☕ Backend Developer
 * 🧠 Passionate about logic building and problem-solving
 
 ## 🛠️ Tech Stack
