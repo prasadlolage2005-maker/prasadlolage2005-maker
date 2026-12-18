@@ -1,18 +1,18 @@
 ## 👨‍💻 About Me
 
+       Hi, I am Prasad Lolage
 * 🎓 Computer Engineering Student
-* ☕ Backend Developer
-* 🧠 Passionate about logic building and problem-solving
+* ☕ Aspiring Computer Engineer
 
 ## 🛠️ Tech Stack
 
 **💻 Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,mysql&theme=dark" />
 </p>
 
-`C` • `C++` • `Java`
+`C` • `C++` • `Java` • `Python` • `SQL`
 
 **🗄️ Databases**
 
