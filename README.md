@@ -51,11 +51,3 @@
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF6A00" />
   </a>
 </p>
-
-<div align="center">
-
-*"Write clean code. Build things that scale."* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=A94F2D&height=100&section=footer" width="100%"/>
-
-</div>
