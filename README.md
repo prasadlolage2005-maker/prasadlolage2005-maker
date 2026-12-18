@@ -1,7 +1,6 @@
 ## 👨‍💻 About Me
 
        Hi, I am Prasad Lolage
-* 🎓 Computer Engineering Student
 * ☕ Aspiring Computer Engineer
 
 ## 🛠️ Tech Stack
